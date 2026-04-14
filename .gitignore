@@ -1,0 +1,5 @@
+__MACOSX/
+node_modules/
+dist/
+package-lock.json
+.parcel_cache/
