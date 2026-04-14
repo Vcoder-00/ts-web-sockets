@@ -54,9 +54,9 @@ MESSAGE: [descrição do resultado ou erro]
    npm install
    ```
 
-2. **Inicie o servidor:**
+2. **Inicie o cliente e  servidor:**
    ```bash
-   npm run server
+   npm run start
    ```
 
 3. **Inicie o cliente:**
